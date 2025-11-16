@@ -1,0 +1,177 @@
+/* Estilos Gerais */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Alinha no topo para formulários maiores */
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    width: 100%;
+}
+
+h1, h2 {
+    color: #007bff;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Estilos da Tela Inicial (Menu) */
+.menu-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.option-card {
+    display: block;
+    text-decoration: none;
+    background-color: #f0f8ff;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #007bff;
+    transition: all 0.3s ease;
+    color: #333;
+}
+
+.option-card:hover {
+    background-color: #e6f7ff;
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.2);
+    transform: translateY(-3px);
+}
+
+.option-card h2 {
+    margin: 0 0 10px 0;
+    color: #007bff;
+    font-size: 1.5em;
+    text-align: left;
+}
+
+.option-card p {
+    margin: 0;
+    font-size: 0.95em;
+    color: #555;
+}
+
+/* Estilos dos Formulários */
+.form-estoque label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: bold;
+    color: #444;
+}
+
+.form-estoque input[type="text"],
+.form-estoque input[type="number"],
+.form-estoque input[type="date"],
+.form-estoque select,
+.form-estoque textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box; /* Inclui padding e border na largura total */
+    font-size: 1em;
+}
+
+.form-estoque textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.form-estoque button[type="submit"] {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745; /* Verde para ação principal */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1em;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.form-estoque button[type="submit"]:hover {
+    background-color: #218838;
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.back-link:hover {
+    color: #0056b3;
+}
+
+.inventory-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 0.95em;
+}
+
+.inventory-table th, .inventory-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.inventory-table th {
+    background-color: #007bff;
+    color: white;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.inventory-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.inventory-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+.status-low {
+    color: #dc3545; /* Vermelho */
+    font-weight: bold;
+}
+
+.status-ok {
+    color: #28a745; /* Verde */
+    font-weight: bold;
+}
+
+/* Estilos para a Mensagem de Confirmação */
+.success-message {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: bold;
+    display: none; /* Inicia escondido */
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
